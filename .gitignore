@@ -1,0 +1,10 @@
+# Installation files - not source code
+IntelliJ IDEA Installation File/
+JDK & JRE Setup File/
+jGRASP installation file/
+JavaForDummies_8thEdition_Listings.zip
+
+# IDE build artifacts
+*.class
+out/
+target/

@@ -1,0 +1,18 @@
+Nothing 
+0
+Omelette 
+7
+Flat Bread 
+5
+Actimel
+6
+Tea
+5
+Cornflakes
+10
+Water  
+7
+Juice  
+7
+Others    
+5

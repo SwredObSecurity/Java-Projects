@@ -1,0 +1,6 @@
+{"sessionId":"9e7223","runId":"initial","hypothesisId":"H1","location":"NurRest.java:58","message":"Loaded price file","data":{"itemsSize":9,"pricesSize":9},"timestamp":1773258818847}
+{"sessionId":"9e7223","runId":"initial","hypothesisId":"H2","location":"NurRest.java:62","message":"Captured first choice and collection point","data":{"firstChoice":0,"collectionPoint":"OpA"},"timestamp":1773258818910}
+{"sessionId":"9e7223","runId":"initial","hypothesisId":"H4","location":"NurRest.java:129","message":"sendOrderMail called","data":{"to":"nurejannat88@yahoo.com","subjectLength":25,"bodyLength":12},"timestamp":1773258818927}
+{"sessionId":"9e7223","runId":"initial","hypothesisId":"H1","location":"NurRest.java:58","message":"Loaded price file","data":{"itemsSize":9,"pricesSize":9},"timestamp":1773258866480}
+{"sessionId":"9e7223","runId":"initial","hypothesisId":"H2","location":"NurRest.java:62","message":"Captured first choice and collection point","data":{"firstChoice":0,"collectionPoint":"OpA"},"timestamp":1773258866524}
+{"sessionId":"9e7223","runId":"initial","hypothesisId":"H4","location":"NurRest.java:129","message":"sendOrderMail called","data":{"to":"nurejannat88@yahoo.com","subjectLength":25,"bodyLength":12},"timestamp":1773258866545}

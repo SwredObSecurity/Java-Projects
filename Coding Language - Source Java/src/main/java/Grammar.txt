@@ -1,0 +1,34 @@
+=========================================
+      MYOPL LANGUAGE SPECIFICATION
+=========================================
+
+KEYWORDS:
+  VAR, FUN, RETURN, IF, THEN, ELSE, FOR, TO, STEP, WHILE, BEGIN, END
+
+BUILT-IN FUNCTIONS:
+  PRINT(val1, val2...) - Outputs to console
+  LEN(list)            - Returns number of elements in a list
+
+OPERATORS:
+  Math:       +, -, *, /
+  Comparison: ==, !=, <, >, <=, >=
+  Logic:      -> (Arrow), = (Assignment)
+  Grouping:   ( ), [ ], BEGIN...END
+
+GRAMMAR:
+  Expression -> VAR ID = Expr | IF Expr THEN Expr (ELSE Expr)?
+
+                | FOR ID = Expr TO Expr (STEP Expr)? THEN Expr
+                | WHILE Expr THEN Expr | RETURN Expr | Comparison
+  Comparison -> Arithmetic ((EE | NE | LT | GT | LTE | GTE) Arithmetic)*
+  Arithmetic -> Term ((PLUS | MINUS) Term)*
+  Term       -> Factor ((MUL | DIV) Factor)*
+  Factor     -> atom ( (args) )*
+  Atom       -> INT | FLOAT | STRING | ID | [list] | (Expr) | FunDef | BEGIN...END
+
+=========================================
+      HOW TO RUN
+=========================================
+1. Compile: javac Shell.java lang/*.java
+2. REPL:    java Shell
+3. File:    java Shell script.myopl
